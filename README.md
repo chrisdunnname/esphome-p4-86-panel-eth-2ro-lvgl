@@ -118,18 +118,14 @@ Tap the change temperature buttons to move slightly or long press to change fast
 - This page provides controls for up to 3 covers showing the current position and any movement.
 
 # Media
-**Internal Audio**
 
-- The page title is configurable.
-- This is the default media view if external output is disabled but an optional toggle can be displayed to allow accessing the external audio view.
-- When SendSpin audio is streamed to this device the internal media page will display and album art and metadata will be shown.
-- The volume controls on the media page control the volume of the S3 box including the Voice Assistant.
 
-**External Audio**
-
-![media](https://github.com/user-attachments/assets/693a625a-7cc2-4523-b6a3-f508334f3232)
-- This is the default media view if external output is enabled but an optional toggle can be displayed to allow accessing the internal audio view.
-- If metadata is available from the external player then album art and song details will be displayed.
+- The page title is configurable. The default is blank.
+- The internal and external media pages look identical.
+- Internal media played with Sendspin shows album art and if the external device supports cast then it will too.
+- Once playing starts if not touched the controls will disappear to an art view showing only album art and progress.
+- Touching the screen will bring back the controls.
+- The volume controls on the internal media page control the volume of the device including the Voice Assistant.
 
 # Screens
 
@@ -145,6 +141,13 @@ Tap the change temperature buttons to move slightly or long press to change fast
 - Icons on this page are red for off and green for on to indicate security status.
 - Keypad - Pin code is required for alarm deactivation or changing modes, but not activation.
 - The device background which defaults to black will change color based on alarm status. The colors are configurable.
+
+# Weather
+
+
+- If enabled a 6 day weather forecast page can appear with a right swipe or navigation from home.
+- This can be configured to be available via a home page button.
+- By default this uses the same weather entity as the screensaver but can be configured.
 
 # Screensaver
 
