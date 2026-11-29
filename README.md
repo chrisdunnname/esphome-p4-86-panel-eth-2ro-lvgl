@@ -122,13 +122,14 @@ Tap the change temperature buttons to move slightly or long press to change fast
 
 - The page title is configurable.
 - This is the default media view if external output is disabled but an optional toggle can be displayed to allow accessing the external audio view.
-- When SendSpin audio is streamed to this device the internal media page will display and alburm art and metadata will be shown.
+- When SendSpin audio is streamed to this device the internal media page will display and album art and metadata will be shown.
 - The volume controls on the media page control the volume of the S3 box including the Voice Assistant.
 
 **External Audio**
 
 ![media](https://github.com/user-attachments/assets/693a625a-7cc2-4523-b6a3-f508334f3232)
 - This is the default media view if external output is enabled but an optional toggle can be displayed to allow accessing the internal audio view.
+- If metadata is available from the external player then album art and song details will be displayed.
 
 # Screens
 
