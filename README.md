@@ -44,12 +44,24 @@ The minimum supported ESPHome version is 2026.11.0.
 Last tested on Home Assistant 2026.11 and ESPHome Version 2026.11.
 
 # Loading
-
-![loading](https://github.com/user-attachments/assets/bc6c3b87-54bb-4726-88f8-fc815d243f2d)
+![boot_screen-dark](screenshots/boot_screen-dark.png)
 
 # Home
+**Default UI Mode**
 
-![Home](https://github.com/user-attachments/assets/090f5618-d5b3-4cca-9809-47ea9067c8e6)
+![home_page-default](screenshots/home_page-default.png)
+
+**Dark UI Mode**
+
+![home_page-dark](screenshots/home_page-dark.png)
+
+**Grey UI Mode**
+
+![home_page-grey](screenshots/home_page-grey.png)
+
+**Light UI Mode**
+
+![home_page-light](screenshots/home_page-light.png)
 
 **Home Page Functions**
 
@@ -67,61 +79,70 @@ Last tested on Home Assistant 2026.11 and ESPHome Version 2026.11.
 - The bottom right button on the device will reboot the device. 
 
 # Voice Assistant
+**Voice Assistant in Default VA Mode**
 
-- Standard experience in Default VA Mode
+![replying_page-va-default-dark](screenshots/replying_page-va-default-dark.png)
 
-**Voice Timer Started**
+**Voice Assistant in HAL VA Mode (animated)**
 
+![replying_page-va-hal-dark](screenshots/replying_page-va-hal-dark.png)
 
-- Standard experience in Default VA Mode
+**Voice Assistant in Home VA Mode (animated)**
+
+![replying_page-va-home-dark](screenshots/replying_page-va-home-dark.png)
 
 **Timer Time Remaining**
 
-
+![time_remaining_page-dark](screenshots/time_remaining_page-dark.png)
 
 **Timer or Alarm Finished**
 
+![timer_finished_page-dark](screenshots/timer_finished_page-dark.png)
+![timer_finished_page-alarm-dark](screenshots/timer_finished_page-alarm-dark.png)
 - Snooze button only shows for Alarm (snooze duration can be set in Home Assistant - default 5 minutes)
 
 # Alarm Clock
-
+![alarmclock_page-dark](screenshots/alarmclock_page-dark.png)
 - Access this page by clicking on the toolbar clock. Allows enabling alarm and setting a time.
 - Up to 2 alarms can be set and a button will show which alarm is being viewed and allow switching between the two.
+- Presence snooze will trigger the ringing alarm clock to snooze only once when motion is detected. 
 - Alarm Clock can be turned off from same page or is available as a switch so it can be turned off from voice assistant.
 - Snooze duration can be set in Home Assistant (default 5 minutes).
 
 # Climate
 
-![climate](https://github.com/user-attachments/assets/30a43196-fd34-4161-9c09-14a5f33dd7dc)
+![climate_page-dark](screenshots/climate_page-dark.png)
 - The page title is configurable.
 - The first item on this page can be configured to show either a temperature sensor or provide the temperature and a button to access the air conditioner.
 
 **Air Conditioner**
 
+![climate_ac_page-dark](screenshots/climate_ac_page-dark.png)
 Tap the change temperature buttons to move slightly or long press to change faster.
 
 # Lights
 
-![lights](https://github.com/user-attachments/assets/53c305bc-e213-47fa-964b-dc8a9ce7419f)
+![lights_page-dark](screenshots/lights_page-dark.png)
 - The page title is configurable.
 - The lights page provides buttons to toggle six configurable lights which can be any entity that supports a toggle function including switch, light, media_player, climate, fan, humidifier, cover, script or siren.
 
 # Controls
 
-![controls](https://github.com/user-attachments/assets/e4f0e6c6-2d10-4a20-9c41-bb84cdd7bdc2)
+![controls_page-dark](screenshots/controls_page-dark.png)
 - The icon of this home page button and the page title are configurable.
 - The controls page provides buttons to toggle configurable controls which can be any entity that supports a toggle function including switch, light, media_player, climate, fan, humidifier, cover, script or siren. Icons can be configured for on and off states and must exist in the icon glyphs (default is switch icon).
 - The second row of controls buttons include an additional substitution to allow more complex implementations where the sensor for the state is a different entity to the one for the switch. If both the action and state entity are the same for a button these operate the same as the other controls. These three controls are configured with icons to show a garage door, dishwasher and a vacuum cleaner.
 
 # Covers
+
+![cover_page-dark](screenshots/cover_page-dark.png)
 - This page is not shown by default but can be configured to show in the home page to replace another icon. 
 - This page provides controls for up to 3 covers showing the current position and any movement.
 
 # Media
 
-<img width="400" height="399" alt="20261130_001104" src="https://github.com/user-attachments/assets/2e9c037a-e00e-478e-a7a5-cea8cac59f63" />
-<img width="400" height="398" alt="20261130_001112" src="https://github.com/user-attachments/assets/2bae56d8-9883-481c-b8bc-547d3cc797cc" />
-
+![media_page-dark](screenshots/media_page-dark.png)
+![media_page-artview-dark](screenshots/media_page-artview-dark.png)
 - The page title is configurable. The default is blank.
 - The internal and external media pages look identical.
 - Internal media played with Sendspin shows album art and if the external device supports cast then it will too.
@@ -130,31 +151,32 @@ Tap the change temperature buttons to move slightly or long press to change fast
 - The volume controls on the internal media page control the volume of the device including the Voice Assistant.
 
 # Screens
-
-![screens](https://github.com/user-attachments/assets/3c97f641-b16e-4f99-8a35-0b176ceaa6d8)
+![scenes_page-dark](screenshots/scenes_page-dark.png)
 - The icon of this home page button and the page title are configurable.
 - This page provides buttons to toggle six configurable items which can be any entity that supports turn_on, turn_off functions including switch, light, media_player, climate, fan, humidifier, cover, script or siren. Icons for the On and Off state can be configured for each entity and must exist in the icon glyphs (default is screen on/off icons).
 
 # Security
-
-![p4_security_new](https://github.com/user-attachments/assets/40c24b27-711c-418b-9ea3-0d3e1b4f9c55)
+![security_page-dark](screenshots/security_page-dark.png)
 - The page title and code page title are configurable.
 - The security page provides buttons to toggle three security items. These will work for locks or any other entity that supports a toggle function including switch, light, media_player, climate, fan, humidifier, cover, script or siren. Icons for the On and Off state can be configured for each entity and must exist in the icon glyphs (default is padlock lock/unlock icons).
 - Icons on this page are red for off and green for on to indicate security status.
 - Keypad - Pin code is required for alarm deactivation or changing modes, but not activation.
 - The device background which defaults to black will change color based on alarm status. The colors are configurable.
 
+![alarm_keypad_page-dark](screenshots/alarm_keypad_page-dark.png)
+
 # Weather
 
-<img width="400" height="399" alt="20261130_001028" src="https://github.com/user-attachments/assets/ed327db9-f878-45fb-abc2-4a4afc414c49" />
+![weather_page-dark](screenshots/weather_page-dark.png)
 
 - If enabled a 6 day weather forecast page can appear with a right swipe or navigation from home.
 - This can be configured to be available via a home page button.
 - By default this uses the same weather entity as the screensaver but can be configured.
 
 # Screensaver
+![saver_page-analog-dark](screenshots/saver_page-analog-dark.png)
+![saver_page-dark](screenshots/saver_page-dark.png)
 
-![p4_digital_screensaver](https://github.com/user-attachments/assets/c0119bf4-0970-47eb-8e49-f71bb348fb83)
 - The page title is configurable.
 - The top centre will show the upcoming alarm clock time if active but can be disabled.
 - The top left corner of the screen shows device Temperature and Humidity from sensors defined in substitutions. These additional substitutions will show temperature or temperature and humidity based on the available entities.
@@ -162,10 +184,11 @@ Tap the change temperature buttons to move slightly or long press to change fast
 - The lower left and right corners include can be configured via substitutions to show any sensor value and any unit of measure. For example these could be air quality indicators. These only show if available. 
 
 # Settings
+![settings_page-dark](screenshots/settings_page-dark.png)
 
 **Voice Settings**
 
-
+![voice_set_page-dark](screenshots/voice_set_page-dark.png)
 - WakeWord Location can be changed from On Device to Home Assistant
 - VA Mode changes the animated voice assistant
 - Mute Responses will mute any response
@@ -174,42 +197,42 @@ Tap the change temperature buttons to move slightly or long press to change fast
 
 **Screensaver Settings**
 
-
+![ss_set_page-dark](screenshots/ss_set_page-dark.png)
 - Screensaver turns on screensaver after the specified delay
 - Settings opens next page to adjust timeouts
 - Turn Screen Off turns off the screen after the specified delay
 
 **Screensaver Timeout Settings**
 
-
+![timeout_settings_page-dark](screenshots/timeout_settings_page-dark.png)
 - Delay Secs is the time until the screensaver starts
 - Screen Off Delay is the time until the screen turns off.
 - The brightness slider allows setting the screensaver brightness.
 
-
 **Info**
 
-
+![info_page-dark](screenshots/info_page-dark.png)
 
 **Device Settings**
 
-
+![device_set_page-dark](screenshots/device_set_page-dark.png)
 - External Audio outputs audio to the external audio player configured in the substitions section.
 - Notify sound triggers a sound when a text notification is sent to the device. This is different to the wake sound.
 - Brightness slider controls screen brightness
 
 **UI Settings**
 
+![ui_set_page-dark](screenshots/ui_set_page-dark.png)
 - Time Format provides 12 or 24 HR time shown in all places
 - ScreenSaver Clock allows Analog or Digital clock to be shown
 - Temperature Unit updates all displayed temperatures to be Celsius or Fahrenheit
 - UI Mode provides the ability to choose the theme.
 
 # Wifi
-
+![wifi_page-dark](screenshots/wifi_page-dark.png)
 
 # OTA Updates
-- OTA is supported.
+![ota_page-dark](screenshots/ota_page-dark.png)
 
 # Getting Started
 
