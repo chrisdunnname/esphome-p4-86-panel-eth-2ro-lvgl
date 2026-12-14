@@ -449,7 +449,7 @@ These substitutions specify the images to be used for core images and default vo
 ```
 
 ### Audio Files
-These substitutions specify the sounds to be used for on device or external audio. The on device sounds will be included in the firmware on the device. The external audio sounds need to be available on your Home Assistant server at the specified URLs.
+These substitutions specify the sounds to be used for on device or external audio. The on device sounds will be included in the firmware on the device. The external audio sounds need to be available on your Home Assistant server at the specified URLs. For alarms and timers that repeat the audio playlist delay is used to specify the repeat interval. This needs to be set to an interval longer than the sound.
 
 ```
 ######  Audio Files ######
@@ -457,6 +457,8 @@ These substitutions specify the sounds to be used for on device or external audi
   timerfinished_ondevice: https://github.com/chrisdunnname/esphome-p4-86-panel-eth-2ro-lvgl/raw/main/sounds/timer_finished.flac
   wakesound_ondevice: https://github.com/chrisdunnname/esphome-p4-86-panel-eth-2ro-lvgl/raw/main/sounds/awake_48k.flac
   notify_ondevice: https://github.com/chrisdunnname/esphome-p4-86-panel-eth-2ro-lvgl/raw/main/sounds/notify.flac
+  # Allow buffered audio to finish before repeating the alarm or timer.
+  alarm_audio_playlist_delay: 2500ms
 # Home Assistant path to MP3 files for external audio sounds
   timerfinished_external: /local/sounds/timer_finished.mp3
   wakesound_external: /local/sounds/awake.mp3
