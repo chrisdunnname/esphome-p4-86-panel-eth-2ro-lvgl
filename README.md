@@ -32,8 +32,8 @@ Wifi is recommended over Ethernet and both models of this device are supported. 
 Optional:
 - Printed 86-Box: https://makerworld.com/en/models/475224-type-86-switch-desktop-base-123-gangs
 
-The minimum supported ESPHome version is 2026.11.0.
-Last tested on Home Assistant 2026.12 and ESPHome Version 2026.11.
+The minimum supported ESPHome version is 2026.12.0.
+Last tested on Home Assistant 2026.12 and ESPHome Version 2026.12.
 
 # Loading
 ![boot_screen-dark](screenshots/boot_screen-dark.png)
